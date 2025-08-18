@@ -1,2 +1,2 @@
 ## Markteting Analysis
-Given a dataset containing information on approximately 38000 leads 
+Given a dataset containing information on approximately 38000 leads, I used various Python libraries to clean and standardize the dataset, which was hosted on JupyterLab. I split the dataset into three different buckets based on the LeadUp course and segmented them into three different datasets, eventually only focusing on the CTO and XLRI courses. Using the cleaned dataset, I used matplotlib through JupyterLab to generate graphs, which were then analyzed with a market perspective to determine the best groups to market the LeadUp courses to, in addition to establishing the best marketing methods. This analysis was integral in informing the July LeadUp marketing campaign.
